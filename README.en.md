@@ -78,6 +78,9 @@ Also: Wu Ji (five seasons: Jue-Spring, Zhi-Summer, Gong-Long Summer, Shang-Autum
 
 ## References
 
+**Clinical study (China)**
+- Zhao N, et al. (Xiyuan Hospital, China Academy of Chinese Medical Sciences). *Design and application of a five-element music software based on emotion classification in malignant tumor population*. World Science and Technology-Modernization of Traditional Chinese Medicine, 2025, 27(7): 1990–1999. DOI: 10.11842/wst.20241225002. [Paper](https://wprim.whocc.org.cn/admin/article/articleDetail?WPRIMID=1214146&articleId=1297675)
+
 **Model**
 - [ccmusic-database/CNPM](https://huggingface.co/ccmusic-database/CNPM) — *Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network* (ISMIR 2022). This tool reproduces the EvalNet + feature pipeline from its source.
 
