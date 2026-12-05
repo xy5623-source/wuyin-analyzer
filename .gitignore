@@ -1,0 +1,13 @@
+# 模型文件（install.bat / download_models.py 会下载到 models/）
+models/*.pt
+
+# 虚拟环境
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 临时产物
+_spec.jpg
+*.csv
