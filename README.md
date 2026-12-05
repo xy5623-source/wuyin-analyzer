@@ -87,7 +87,10 @@ venv\Scripts\python.exe guijing.py --csv 结果.csv
 
 **中医理论**：《周礼·春官》（五声）、《黄帝内经·素问·阴阳应象大论》（五音配五脏）、《礼记·月令》（配四时）、《史记·乐书》（通血脉）、三分损益法（伶伦作乐律）、《洪武正韵》（古音）、朱载堉《律吕精义》（十二平均律）。
 
-## 相关文献（国外）
+## 相关文献
+
+**临床研究（国内）**
+- 赵楠 等（中国中医科学院西苑医院）. 基于情绪分类的五行音乐软件在恶性肿瘤人群中的设计与应用. **世界科学技术-中医药现代化, 2025, 27(7): 1990–1999**. DOI: 10.11842/wst.20241225002. [论文链接](https://wprim.whocc.org.cn/admin/article/articleDetail?WPRIMID=1214146&articleId=1297675)
 
 **模型**
 - [ccmusic-database/CNPM](https://huggingface.co/ccmusic-database/CNPM) —— ISMIR 2022 论文《Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network》
