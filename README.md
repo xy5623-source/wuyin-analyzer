@@ -96,8 +96,6 @@ venv\Scripts\python.exe guijing.py --csv 结果.csv
 - [ccmusic-database/CNPM](https://huggingface.co/ccmusic-database/CNPM) —— ISMIR 2022 论文《Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network》
 
 **五音 / 音乐治疗的国际研究**
-- Calamassi & Pomponi (2019). *Music tuned to 440 Hz versus 432 Hz and the health effects: a double-blind cross-over pilot study*. **Explore, 15(4), 283–290**. [DOI](https://doi.org/10.1016/j.explore.2019.04.001)
-- 音乐家与非音乐家聆听 440/432 Hz 时的脑电活动差异（2025）. [Rast Musicology Journal](https://dergipark.org.tr/en/download/article-cite-file/1604583/type/6)
 - *Healing Effects of Music, Healing Frequencies, and Binaural Beats*（2026 综述）. [Cureus](https://www.cureus.com/articles/354102)
 
 ## License

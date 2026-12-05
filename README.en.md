@@ -85,8 +85,6 @@ Also: Wu Ji (five seasons: Jue-Spring, Zhi-Summer, Gong-Long Summer, Shang-Autum
 - [ccmusic-database/CNPM](https://huggingface.co/ccmusic-database/CNPM) — *Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network* (ISMIR 2022). This tool reproduces the EvalNet + feature pipeline from its source.
 
 **International research on five-tone / music therapy**
-- Calamassi & Pomponi (2019). *Music tuned to 440 Hz versus 432 Hz and the health effects: a double-blind cross-over pilot study*. **Explore, 15(4), 283–290**. [DOI](https://doi.org/10.1016/j.explore.2019.04.001)
-- Brain electrical activity differences between musicians and non-musicians listening to 440/432 Hz (2025). [Rast Musicology Journal](https://dergipark.org.tr/en/download/article-cite-file/1604583/type/6)
 - *Healing Effects of Music, Healing Frequencies, and Binaural Beats* (2026 review). [Cureus](https://www.cureus.com/articles/354102)
 
 **TCM classics**: *Zhou Li* (Five Tones), *Huangdi Neijing · Suwen* (tones ↔ organs), *Liji · Yueling* (tones ↔ seasons), *Shiji · Yueshu* (music moves blood and spirit), Sanfen Sunyi law (Ling Lun), *Hongwu Zhengyun* (ancient pronunciation), Zhu Zaiyu's *Lülü Jingyi* (twelve-tone equal temperament).
