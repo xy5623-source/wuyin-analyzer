@@ -97,7 +97,6 @@ venv\Scripts\python.exe guijing.py --csv 结果.csv
 
 **五音 / 音乐治疗的国际研究**
 - Calamassi & Pomponi (2019). *Music tuned to 440 Hz versus 432 Hz and the health effects: a double-blind cross-over pilot study*. **Explore, 15(4), 283–290**. [DOI](https://doi.org/10.1016/j.explore.2019.04.001)
-- 432 Hz 与 443 Hz 声音干预对癌症患者心血管参数的影响：随机交叉试验（2025）. [BMC Complementary Medicine and Therapies](https://link.springer.com/article/10.1186/s12906-025-04758-5)（PMID 39844155）
 - 音乐家与非音乐家聆听 440/432 Hz 时的脑电活动差异（2025）. [Rast Musicology Journal](https://dergipark.org.tr/en/download/article-cite-file/1604583/type/6)
 - *Healing Effects of Music, Healing Frequencies, and Binaural Beats*（2026 综述）. [Cureus](https://www.cureus.com/articles/354102)
 

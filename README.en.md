@@ -86,7 +86,6 @@ Also: Wu Ji (five seasons: Jue-Spring, Zhi-Summer, Gong-Long Summer, Shang-Autum
 
 **International research on five-tone / music therapy**
 - Calamassi & Pomponi (2019). *Music tuned to 440 Hz versus 432 Hz and the health effects: a double-blind cross-over pilot study*. **Explore, 15(4), 283–290**. [DOI](https://doi.org/10.1016/j.explore.2019.04.001)
-- Sound interventions tuned to 432 Hz vs 443 Hz on cardiovascular parameters in cancer patients: a randomized cross-over trial (2025). [BMC Complementary Medicine and Therapies](https://link.springer.com/article/10.1186/s12906-025-04758-5) (PMID 39844155)
 - Brain electrical activity differences between musicians and non-musicians listening to 440/432 Hz (2025). [Rast Musicology Journal](https://dergipark.org.tr/en/download/article-cite-file/1604583/type/6)
 - *Healing Effects of Music, Healing Frequencies, and Binaural Beats* (2026 review). [Cureus](https://www.cureus.com/articles/354102)
 
