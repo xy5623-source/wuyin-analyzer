@@ -1,5 +1,7 @@
 # 五音调式分析器 · WuYin Analyzer
 
+**中文** | [English](README.en.md)
+
 用深度学习模型（CNPM）识别音乐的**五音调式（宫商角徵羽）**，并映射到中医**五行五脏归经**体系。
 
 > 输入一个音乐目录 → 输出每首的调式 + 对应脏腑 + 补泻功效。
@@ -81,6 +83,17 @@ venv\Scripts\python.exe guijing.py --csv 结果.csv
 **模型**：CNPM（Chinese National Pentatonic Modes），MIT，[HuggingFace](https://huggingface.co/ccmusic-database/CNPM)。论文 *Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network*（ISMIR 2022）。本工具复现自其源码 `ccmusic-database/CNPM` 的 EvalNet + 特征流程。
 
 **中医理论**：《周礼·春官》（五声）、《黄帝内经·素问·阴阳应象大论》（五音配五脏）、《礼记·月令》（配四时）、《史记·乐书》（通血脉）、三分损益法（伶伦作乐律）、《洪武正韵》（古音）、朱载堉《律吕精义》（十二平均律）。
+
+## 相关文献（国外）
+
+**模型**
+- [ccmusic-database/CNPM](https://huggingface.co/ccmusic-database/CNPM) —— ISMIR 2022 论文《Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network》
+
+**五音 / 音乐治疗的国际研究**
+- Calamassi & Pomponi (2019). *Music tuned to 440 Hz versus 432 Hz and the health effects: a double-blind cross-over pilot study*. **Explore, 15(4), 283–290**. [DOI](https://doi.org/10.1016/j.explore.2019.04.001)
+- 432 Hz 与 443 Hz 声音干预对癌症患者心血管参数的影响：随机交叉试验（2025）. [BMC Complementary Medicine and Therapies](https://link.springer.com/article/10.1186/s12906-025-04758-5)（PMID 39844155）
+- 音乐家与非音乐家聆听 440/432 Hz 时的脑电活动差异（2025）. [Rast Musicology Journal](https://dergipark.org.tr/en/download/article-cite-file/1604583/type/6)
+- *Healing Effects of Music, Healing Frequencies, and Binaural Beats*（2026 综述）. [Cureus](https://www.cureus.com/articles/354102)
 
 ## License
 
