@@ -1,5 +1,8 @@
 # WuYin Analyzer · 五音调式分析器
 
+> 🎵 **Relief for depression, anxiety and other psychological disorders, and insomnia** (related research)
+> Deep-learning recognition of WuYin modes (Gong/Shang/Jue/Zhi/Yu), mapped to the TCM Wu Xing / Wu Zang gui-jing system.
+
 Recognize the **WuYin (five-tone) mode** of music — **Gong, Shang, Jue, Zhi, Yu** — with a deep-learning model (CNPM), and map it to the **Wu Xing (five phases) / Wu Zang (five organs) gui-jing (channel attribution)** system of Traditional Chinese Medicine.
 
 > Point it at a music folder → get each track's mode + its corresponding organ + tonifying/draining effect.
