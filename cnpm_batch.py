@@ -103,6 +103,11 @@ def main():
     if "--out" in args:
         out_csv = args[args.index("--out") + 1]
 
+    if not os.path.exists(save_path):
+        print(f"缺少模型文件: {save_path}")
+        extra = " --all" if model_name != "vgg11_bn" else ""
+        print(f"请先运行: venv\\Scripts\\python.exe download_models.py{extra}")
+        sys.exit(1)
     print(f"加载模型 {model_name} ...")
     model = build_model(model_name, save_path)
 

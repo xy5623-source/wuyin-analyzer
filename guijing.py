@@ -4,7 +4,7 @@
     python guijing.py 宫                 # 查单个调式的归经
     python guijing.py --csv 调式结果.csv # 批量：读 CNPM 的 CSV，加归经列输出
 """
-import sys, csv
+import sys, csv, os
 sys.stdout.reconfigure(encoding="utf-8")
 
 GUIJING = {
@@ -34,7 +34,7 @@ def main():
     arg = sys.argv[1]
     if arg == "--csv":
         csv_in = sys.argv[2]
-        csv_out = csv_in.replace(".csv", "_归经.csv")
+        csv_out = os.path.splitext(csv_in)[0] + "_归经.csv"
         with open(csv_in, encoding="utf-8-sig") as f:
             rows = list(csv.reader(f))
         header, data = rows[0], rows[1:]

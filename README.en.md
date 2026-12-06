@@ -1,6 +1,6 @@
 # WuYin Analyzer · 五音调式分析器
 
-> 🎵 **Relief for depression, anxiety and other psychological disorders, and insomnia** (related research)
+> 🎵 **Relief for depression, anxiety and other psychological disorders, and insomnia** ([related research](#references))
 > Deep-learning recognition of WuYin modes (Gong/Shang/Jue/Zhi/Yu), mapped to the TCM Wu Xing / Wu Zang gui-jing system.
 
 Recognize the **WuYin (five-tone) mode** of music — **Gong, Shang, Jue, Zhi, Yu** — with a deep-learning model (CNPM), and map it to the **Wu Xing (five phases) / Wu Zang (five organs) gui-jing (channel attribution)** system of Traditional Chinese Medicine.
@@ -27,6 +27,17 @@ Double-click **`install.bat`** (requires Python 3.10+ on PATH). It will:
 
 > If the download fails, manually download [save_vgg11bn.pt](https://huggingface.co/ccmusic-database/CNPM/resolve/main/vgg11_bn_cqt_2024-12-03_03-25-52/save.pt) and put it in `models/`.
 
+**macOS / Linux (manual)**:
+
+```bash
+python3 -m venv venv && source venv/bin/activate
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+pip install librosa matplotlib pillow numpy
+python download_models.py          # export HTTPS_PROXY=... first if needed
+```
+
+> `requirements.txt` is equivalent to the two pip lines; install CPU torch first so it is not replaced by the CUDA build.
+
 ### 2. Analyze music
 
 ```bat
@@ -36,7 +47,7 @@ venv\Scripts\python.exe cnpm_batch.py "D:\your\music\folder" --out result.csv
 # Segmented sampling (long tracks >3 min)
 venv\Scripts\python.exe segment.py "D:\your\music\folder" --windows 3 --out result.csv
 
-# Gui-jing mapping (mode → Wu Xing / Wu Zang / tonify-drain / effect)
+# Gui-jing mapping (mode → Wu Xing / Wu Zang / tonify-drain / effect); writes result_gui-jing.csv
 venv\Scripts\python.exe guijing.py --csv result.csv
 ```
 

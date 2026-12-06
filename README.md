@@ -2,7 +2,7 @@
 
 **中文** | [English](README.en.md)
 
-> 🎵 **缓解抑郁和焦虑等心理障碍，改善失眠**（相关研究）
+> 🎵 **缓解抑郁和焦虑等心理障碍，改善失眠**（[相关研究](#相关文献)）
 > 用深度学习识别五音调式（宫商角徵羽），按中医五行五脏归经给音乐分型。
 
 用深度学习模型（CNPM）识别音乐的**五音调式（宫商角徵羽）**，并映射到中医**五行五脏归经**体系。
@@ -34,6 +34,17 @@
 > ```
 > 或手动下载 [save_vgg11bn.pt](https://huggingface.co/ccmusic-database/CNPM/resolve/main/vgg11_bn_cqt_2024-12-03_03-25-52/save.pt) 放到 `models/`。
 
+**macOS / Linux（手动）**：
+
+```bash
+python3 -m venv venv && source venv/bin/activate
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+pip install librosa matplotlib pillow numpy
+python download_models.py          # 也可先 export HTTPS_PROXY=... 再跑
+```
+
+> 提示：`requirements.txt` 与上面两条 pip 等价；先装好 CPU 版 torch 再装它，torch 不会被重装成 CUDA 版。
+
 ### 2. 分析音乐
 
 ```bat
@@ -43,7 +54,7 @@ venv\Scripts\python.exe cnpm_batch.py "D:\你的音乐目录" --out 结果.csv
 # 分段采样（长曲 >3 分钟）
 venv\Scripts\python.exe segment.py "D:\你的音乐目录" --windows 3 --out 结果.csv
 
-# 归经映射（调式 → 五行/五脏/补泻/功效）
+# 归经映射（调式 → 五行/五脏/补泻/功效）；输出 结果_归经.csv
 venv\Scripts\python.exe guijing.py --csv 结果.csv
 ```
 
@@ -83,7 +94,7 @@ venv\Scripts\python.exe guijing.py --csv 结果.csv
 
 ## 引用
 
-**模型**：CNPM（Chinese National Pentatonic Modes），MIT，[HuggingFace](https://huggingface.co/ccmusic-database/CNPM)。论文 *Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network*（ISMIR 2022）。本工具复现自其源码 `ccmusic-database/CNPM` 的 EvalNet + 特征流程。
+**模型**：CNPM（Chinese National Pentatonic Modes），MIT，[HuggingFace](https://huggingface.co/ccmusic-database/CNPM)。论文 *Automatic Chinese National Pentatonic Modes Recognition Using Convolutional Neural Network*（ISMIR 2022）。本工具复现自其源码 [ccmusic-database/CNPM](https://github.com/ccmusic-database/CNPM) 的 EvalNet + 特征流程。
 
 **中医理论**：《周礼·春官》（五声）、《黄帝内经·素问·阴阳应象大论》（五音配五脏）、《礼记·月令》（配四时）、《史记·乐书》（通血脉）、三分损益法（伶伦作乐律）、《洪武正韵》（古音）、朱载堉《律吕精义》（十二平均律）。
 

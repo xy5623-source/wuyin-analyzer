@@ -70,7 +70,12 @@ def main():
     if "--out" in args:
         out_csv = args[args.index("--out") + 1]
 
-    model = build_model("vgg11_bn", os.path.join(HERE, "models", "save_vgg11bn.pt"))
+    model_path = os.path.join(HERE, "models", "save_vgg11bn.pt")
+    if not os.path.exists(model_path):
+        print(f"缺少模型文件: {model_path}")
+        print("请先运行: venv\\Scripts\\python.exe download_models.py")
+        sys.exit(1)
+    model = build_model("vgg11_bn", model_path)
 
     audio_exts = (".mp3", ".wav", ".m4a", ".flac", ".ogg", ".aac")
     files = sorted(f for f in glob.glob(os.path.join(music_dir, "*"))

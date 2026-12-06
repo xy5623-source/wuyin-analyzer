@@ -11,6 +11,13 @@ if errorlevel 1 (
     pause
     exit /b 1
 )
+python -c "import sys; sys.exit(0 if sys.version_info >= (3, 10) else 1)"
+if errorlevel 1 (
+    echo [ERROR] Python 3.10+ is required. Found:
+    python --version
+    pause
+    exit /b 1
+)
 
 echo [1/4] Creating virtual environment...
 python -m venv venv
@@ -32,6 +39,11 @@ if errorlevel 1 (
 
 echo [3/4] Installing other dependencies...
 pip install librosa matplotlib pillow numpy
+if errorlevel 1 (
+    echo [ERROR] Dependency install failed. Check network.
+    pause
+    exit /b 1
+)
 
 echo [4/4] Downloading CNPM model (~339MB)...
 python download_models.py
@@ -40,6 +52,9 @@ if errorlevel 1 (
     echo        set HTTPS_PROXY=http://127.0.0.1:7890
     echo        venv\Scripts\python.exe download_models.py
     echo     Or manually put save_vgg11bn.pt into the models\ folder.
+)
+if not exist models\save_vgg11bn.pt (
+    echo [WARN] models\save_vgg11bn.pt is still missing - analysis will fail until it is there.
 )
 
 echo.
